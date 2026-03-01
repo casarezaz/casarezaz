@@ -1,27 +1,25 @@
-# Hey, I'm Angie.
+# Angie Casarez
 
-**Detection engineer. Threat hunter. The person who writes the rules that catch the things that go bump in your network.**
+I build the detections that catch the things your antivirus missed.
 
-5+ years in Security Operations across Fortune 500 environments — threat hunting, incident response, and detection engineering. I've operated Darktrace and Recorded Future, built custom Splunk detections, hunted with CrowdStrike Falcon, and worked across the full kill chain from initial access to exfiltration.
-
-## What's Here
-
-**[dns-mastery](https://github.com/casarezaz/dns-mastery)** — A hands-on lab series for DNS infrastructure analysis. Delegation chain tracing, record type security assessment with MITRE ATT&CK mappings, and resolver cache behavior analysis. Python tools that wrap `dig` with structured output and visual reporting.
-
-## Certifications
-
-`CISSP` · `GCIH` · `GSEC` · `eJPT`
-
-## Research & Publications
-
-- **Beneath the Stack** — White paper on physical layer security vulnerabilities in telecommunications infrastructure
-- **NIST COSAiS** — Contributing to AI security control overlays
-- **Patent Pending** — Optical Lattice Processing System
-
-## Find Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ageean)
+Detection engineering, threat hunting, incident response — 5+ years across Fortune 500 SOCs. I've hunted adversaries in CrowdStrike Falcon, written Splunk correlation rules that actually fire when they should, and operated Darktrace and Recorded Future before most teams had heard of either.
 
 ---
 
-*IEEE Tucson Chapter Vice Chair · WhatNXT Summit Founder · University of Arizona BAS Cyber Operations*
+### ai-ml-security
+
+Contributing to NIST's AI security frameworks (COSAiS) and developing training content for securing machine learning pipelines. Focused on control overlays, adversarial threat modeling, and making AI security practical for teams that don't have a dedicated ML engineer.
+
+### dns-mastery
+
+**[casarezaz/dns-mastery](https://github.com/casarezaz/dns-mastery)** — Python toolkit for DNS infrastructure analysis. Traces delegation chains from root servers, maps record types against MITRE ATT&CK, and tracks resolver cache behavior. Built because I got tired of staring at raw `dig` output.
+
+---
+
+`CISSP` · `GCIH` · `GSEC` · `eJPT`
+
+**Beneath the Stack** — White paper on physical layer telecom vulnerabilities · **NIST COSAiS** contributor · **Patent pending** — Optical Lattice Processing System
+
+IEEE Tucson · WhatNXT Summit Founder · University of Arizona BAS Cyber Operations
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ageean)
